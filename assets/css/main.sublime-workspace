@@ -1,0 +1,264 @@
+{
+	"auto_complete":
+	{
+		"selected_items":
+		[
+		]
+	},
+	"buffers":
+	[
+	],
+	"build_system": "",
+	"build_system_choices":
+	[
+	],
+	"build_varint": "",
+	"command_palette":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"console":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"distraction_free":
+	{
+		"menu_visible": true,
+		"show_minimap": false,
+		"show_open_files": false,
+		"show_tabs": false,
+		"side_bar_visible": false,
+		"status_bar_visible": false
+	},
+	"file_history":
+	[
+		"/C/xampp/htdocs/html/assets/css/main.css",
+		"/C/xampp/htdocs/Health-Buddy/octave-health-backend/.env",
+		"/C/Users/LENOVO/Downloads/hb_backup_231026.sql",
+		"/C/Users/LENOVO/Downloads/ID.jpg",
+		"/C/Users/LENOVO/Downloads/ECG.jpg",
+		"/C/xampp/htdocs/octave-health-backend/resources/views/emails/loginCredential.blade.php",
+		"/C/xampp/htdocs/octave-health-backend/public/theme/admin/dist/js/pages/dashboard.js",
+		"/C/xampp/htdocs/octave-health-backend/resources/views/admin/dashboard.blade.php",
+		"/C/xampp/htdocs/octave-health-backend/public/theme/admin/bower_components/jquery/dist/jquery.js",
+		"/C/xampp/htdocs/octave-health-backend/public/theme/admin/bower_components/ckeditor/plugins/clipboard/dialogs/paste.js",
+		"/C/xampp/htdocs/octave-health-backend/resources/views/admin/cases/tabs/appointmentDetails.blade.php",
+		"/C/xampp/htdocs/octave-health-backend/resources/views/admin/cases/providerCases/tabs/caseHistory.blade.php",
+		"/C/xampp/htdocs/octave-health-backend/resources/views/admin/cases/providerCases/view.blade.php",
+		"/C/xampp/htdocs/octave-health-backend/resources/views/admin/doctor/tabs/basicDetails.blade.php",
+		"/C/xampp/htdocs/octave-health-backend/resources/views/admin/partials/appoinmentConfirmationModel.blade.php",
+		"/C/xampp/htdocs/octave-health-backend/resources/views/admin/partials/modalCallSummary.blade.php",
+		"/C/xampp/htdocs/octave-health-backend/resources/views/admin/partials/callSummary.blade.php",
+		"/C/xampp/htdocs/octave-health-backend/config/logging.php",
+		"/C/xampp/htdocs/octave-health-backend/config/view.php",
+		"/C/xampp/htdocs/octave-health-backend/config/permission.php",
+		"/C/xampp/htdocs/octave-health-backend/resources/views/admin/doctor/view/viewTab/doctorDetailsView.blade.php",
+		"/C/xampp/htdocs/octave-health-backend/resources/views/admin/doctorManage/showModal.blade.php",
+		"/C/xampp/htdocs/octave-health-backend/resources/views/admin/doctor/index.blade.php",
+		"/C/xampp/htdocs/octave-health-backend/resources/views/admin/roles/index.blade.php",
+		"/C/xampp/htdocs/octave-health-backend/resources/views/admin/roles/add.blade.php",
+		"/C/xampp/htdocs/octave-health-backend/resources/views/admin/doctorManage/index.blade.php",
+		"/C/xampp/htdocs/octave-health-backend/resources/views/admin/doctorManagement/showModal.blade.php",
+		"/C/xampp/htdocs/octave-health-backend/resources/views/admin/doctorManagement/index.blade.php",
+		"/C/xampp/htdocs/octave-health-backend/resources/views/admin/doctor/add.blade.php",
+		"/C/xampp/htdocs/octave-health-backend/resources/views/admin/doctor/view/viewTab/hospitalDocumentView.blade.php",
+		"/C/xampp/htdocs/octave-health-backend/resources/views/admin/includes/header.blade.php",
+		"/C/xampp/htdocs/octave-health-backend/resources/views/admin/includes/rightSidebar.blade.php",
+		"/C/xampp/htdocs/octave-health-backend/frontend/src/views/charts-and-maps/charts/chartjs/charts-components/ChartjsComponentHorizontalBarChart.vue",
+		"/C/xampp/htdocs/octave-health-backend/frontend/src/views/charts-and-maps/charts/chartjs/chartjsData.js",
+		"/C/xampp/htdocs/octave-health-backend/frontend/src/views/charts-and-maps/charts/apex-chart/apexChartData.js",
+		"/C/xampp/htdocs/octave-health-backend/resources/views/admin/includes/footer.blade.php",
+		"/C/xampp/htdocs/octave-health-backend/resources/views/admin/auth/login.blade.php",
+		"/C/xampp/htdocs/octave-health-backend/resources/views/admin/auth/layouts/app.blade.php",
+		"/C/xampp/htdocs/octave-health-backend/resources/views/admin/layouts/app.blade.php",
+		"/C/xampp/htdocs/octave-health-backend/resources/views/admin/includes/loader.blade.php",
+		"/C/xampp/htdocs/octave-health-backend/resources/views/admin/includes/breadcrumbs.blade.php",
+		"/C/xampp/htdocs/octave-health-backend/resources/views/admin/includes/sidebar.blade.php",
+		"/C/xampp/htdocs/octave-health-backend/resources/views/admin/profile.blade.php",
+		"/C/xampp/htdocs/octave-health-backend/resources/views/emails/contactUsMail.blade.php",
+		"/C/Users/LENOVO/Desktop/ANMOL/Software/octave-health-backend/resources/views/admin/auth/layouts/app.blade.php",
+		"/C/Users/LENOVO/Desktop/ANMOL/Software/octave-health-backend/resources/views/application.blade.php",
+		"/C/xampp/htdocs/octave-health-backend/resources/views/emails/confromeMailForProvider.blade.php",
+		"/C/xampp/htdocs/octave-health-backend/resources/views/emails/confromemail.blade.php",
+		"/C/Users/LENOVO/Desktop/ANMOL/Software/octave-health-backend/resources/views/front/home.blade.php",
+		"/C/Users/LENOVO/Desktop/ANMOL/Software/octave-health-backend/resources/css/app.css",
+		"/C/Users/LENOVO/Desktop/ANMOL/Software/octave-health-backend/resources/views/admin/paramadic/add.blade.php",
+		"/C/Users/LENOVO/Desktop/ANMOL/Software/octave-health-backend/resources/views/admin/dashboard.blade.php",
+		"/C/Users/LENOVO/Desktop/ANMOL/Software/octave-health-backend/resources/views/admin/layouts/app.blade.php",
+		"/C/Users/LENOVO/Desktop/ANMOL/Software/octave-health-backend/resources/views/admin/includes/footer.blade.php",
+		"/C/Users/LENOVO/Desktop/ANMOL/Software/octave-health-backend/resources/views/admin/includes/header.blade.php",
+		"/C/Users/LENOVO/Desktop/ANMOL/Software/octave-health-backend/resources/views/admin/includes/loader.blade.php",
+		"/C/Users/LENOVO/Desktop/ANMOL/Software/octave-health-backend/resources/views/admin/doctorManagement/index.blade.php",
+		"/C/Users/LENOVO/Desktop/ANMOL/Software/octave-health-backend/resources/views/admin/includes/breadcrumbs.blade.php",
+		"/C/Users/LENOVO/Desktop/ANMOL/Software/octave-health-backend/resources/views/admin/includes/flashMSG.blade.php",
+		"/C/Users/LENOVO/Desktop/ANMOL/Software/octave-health-backend/resources/views/admin/includes/sidebar.blade.php",
+		"/C/Users/LENOVO/Desktop/ANMOL/Software/octave-health-backend/resources/views/admin/includes/rightSidebar.blade.php",
+		"/C/Users/LENOVO/Desktop/ANMOL/Software/octave-health-backend/resources/views/admin/profile.blade.php",
+		"/C/Users/LENOVO/Desktop/ANMOL/Software/octave-health-backend/resources/views/admin/pdfView/agreementFormShow.blade.php",
+		"/C/Users/LENOVO/Desktop/ANMOL/Software/octave-health-backend/resources/views/admin/pdfView/ProvierEmpanelmentLetter.blade.php",
+		"/C/Users/LENOVO/Desktop/ANMOL/Software/octave-health-backend/resources/views/admin/partials/downloadReportOfVMER.blade.php",
+		"/C/Users/LENOVO/Desktop/ANMOL/Software/octave-health-backend/resources/views/admin/partials/action.blade.php",
+		"/C/Users/LENOVO/Desktop/ANMOL/Software/octave-health-backend/resources/views/admin/cases/providerCases/tabs/caseHistory.blade.php",
+		"/C/Users/LENOVO/Desktop/ANMOL/Software/octave-health-backend/resources/views/admin/cases/providerCases/view.blade.php",
+		"/C/Users/LENOVO/Desktop/ANMOL/Software/octave-health-backend/resources/views/admin/bmws/add.blade.php",
+		"/C/Users/LENOVO/Desktop/ANMOL/Software/octave-health-backend/resources/views/admin/auth/passwords/emailForm.blade.php",
+		"/C/Users/LENOVO/Desktop/ANMOL/Software/octave-health-backend/resources/views/admin/auth/passwords/resetForm.blade.php",
+		"/C/Users/LENOVO/Desktop/ANMOL/Software/octave-health-backend/resources/views/front/privacyPollicy.blade.php",
+		"/C/Users/LENOVO/Desktop/ANMOL/Software/octave-health-backend/resources/views/emails/verificationemail.blade.php",
+		"/C/Users/LENOVO/Desktop/ANMOL/Software/octave-health-backend/resources/views/emails/contactUsMail.blade.php",
+		"/C/Users/LENOVO/Desktop/ANMOL/Software/octave-health-backend/resources/views/emails/confromeMailForProvider.blade.php",
+		"/C/Users/LENOVO/Desktop/ANMOL/Software/octave-health-backend/resources/views/emails/EmpanelmentLetter.blade.php",
+		"/C/Users/LENOVO/Desktop/ANMOL/Software/octave-health-backend/resources/views/emails/confromemail.blade.php",
+		"/C/Users/LENOVO/Desktop/ANMOL/Software/octave-health-backend/resources/views/emails/providerVerificationLinkOpen.blade.php",
+		"/C/Users/LENOVO/Desktop/ANMOL/Software/octave-health-backend/resources/views/emails/loginCredential.blade.php",
+		"/C/Users/LENOVO/Desktop/ANMOL/Software/octave-health-backend/resources/views/emails/forgotPasswordTemplate.blade.php",
+		"/C/xampp/htdocs/octave-health-backend/.env",
+		"/C/Users/LENOVO/Downloads/PASAM SEKHAR R  X RAY .jpeg",
+		"/C/Users/LENOVO/Downloads/PASAM SEKHAR R  PH.jpeg",
+		"/C/Users/LENOVO/Downloads/PASAM SEKHAR R ID.jpeg",
+		"/C/Users/LENOVO/Desktop/ANMOL/Software/Octave-Database.sql",
+		"/C/xampp/htdocs/octave-health-backend/resources/views/application.blade.php",
+		"/C/xampp/htdocs/octave-health-backend/resources/views/emails/verificationemail.blade.php",
+		"/C/xampp/htdocs/octave-health-backend/resources/views/emails/providerVerificationLinkOpen.blade.php",
+		"/C/xampp/htdocs/octave-health-backend/resources/views/emails/EmpanelmentLetter.blade.php",
+		"/C/xampp/htdocs/octave-health-backend/resources/views/emails/forgotPasswordTemplate.blade.php",
+		"/C/xampp/htdocs/octave-health-backend/resources/views/emails/index.blade.php",
+		"/C/xampp/htdocs/octave-health-backend/public/theme/admin/dist/css/skins/_all-skins.css",
+		"/C/xampp/htdocs/octave-health-backend/public/theme/admin/dist/css/skins/_all-skins.min.css",
+		"/C/xampp/htdocs/octave-health-backend/public/theme/admin/dist/css/skins/skin-black.min.css",
+		"/C/xampp/htdocs/octave-health-backend/resources/css/app.css"
+	],
+	"find":
+	{
+		"height": 27.0
+	},
+	"find_in_files":
+	{
+		"height": 101.0,
+		"where_history":
+		[
+		]
+	},
+	"find_state":
+	{
+		"case_sensitive": false,
+		"find_history":
+		[
+		],
+		"highlight": true,
+		"in_selection": false,
+		"preserve_case": false,
+		"regex": false,
+		"replace_history":
+		[
+		],
+		"reverse": false,
+		"scrollbar_highlights": true,
+		"show_context": true,
+		"use_buffer2": true,
+		"use_gitignore": true,
+		"whole_word": false,
+		"wrap": true
+	},
+	"groups":
+	[
+		{
+			"sheets":
+			[
+			]
+		}
+	],
+	"incremental_find":
+	{
+		"height": 27.0
+	},
+	"input":
+	{
+		"height": 0.0
+	},
+	"layout":
+	{
+		"cells":
+		[
+			[
+				0,
+				0,
+				1,
+				1
+			]
+		],
+		"cols":
+		[
+			0.0,
+			1.0
+		],
+		"rows":
+		[
+			0.0,
+			1.0
+		]
+	},
+	"menu_visible": true,
+	"output.find_results":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"pinned_build_system": "",
+	"project": "main.sublime-project",
+	"replace":
+	{
+		"height": 50.0
+	},
+	"save_all_on_build": true,
+	"select_file":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"select_project":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"select_symbol":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"selected_group": 0,
+	"settings":
+	{
+	},
+	"show_minimap": true,
+	"show_open_files": false,
+	"show_tabs": true,
+	"side_bar_visible": true,
+	"side_bar_width": 310.0,
+	"status_bar_visible": true,
+	"template_settings":
+	{
+	}
+}
