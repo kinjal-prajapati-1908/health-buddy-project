@@ -1107,82 +1107,183 @@ section,
 /*--------------------------------------------------------------
 # Services Section
 --------------------------------------------------------------*/
-.services .service-item {
-  background-color: var(--surface-color);
-  text-align: center;
-  border: 1px solid color-mix(in srgb, var(--default-color), transparent 85%);
-  padding: 80px 20px;
-  transition: all ease-in-out 0.3s;
-  height: 100%;
+
+/*--------------------------------------------------------------
+Services Section
+--------------------------------------------------------------*/
+
+/*************************************************
+ HEALTH BUDDY CUSTOM SERVICES DESIGN
+*************************************************/
+
+/*==================================================
+HEALTH BUDDY SERVICES
+==================================================*/
+
+.services{
+    background:#f8fbfd;
 }
 
-.services .service-item .icon {
-  margin: 0 auto;
-  width: 64px;
-  height: 64px;
-  background: var(--accent-color);
-  border-radius: 4px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  margin-bottom: 20px;
-  transition: 0.3s;
-  transform-style: preserve-3d;
+.services .service-item{
+    position:relative;
+    background:#ffffff;
+    border-radius:25px;
+    padding:25px 20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    overflow:hidden;
+    text-align:center;
+    transition:all .35s ease;
+    display:flex;
+    flex-direction:column;
+    min-height:420px;
 }
 
-.services .service-item .icon i {
-  color: var(--contrast-color);
-  font-size: 28px;
-  transition: ease-in-out 0.3s;
+.services .service-item:hover{
+    background:linear-gradient(135deg,#28A745,#1b9439) !important;
+    transform:translateY(-10px);
+    box-shadow:0 20px 40px rgba(0,0,0,.15);
 }
 
-.services .service-item .icon::before {
-  position: absolute;
-  content: "";
-  left: -8px;
-  top: -8px;
-  height: 100%;
-  width: 100%;
-  background: color-mix(in srgb, var(--accent-color), transparent 80%);
-  border-radius: 5px;
-  transition: all 0.3s ease-out 0s;
-  transform: translateZ(-1px);
+.services .service-shape{
+    position:absolute;
+    top:-60px;
+    right:-60px;
+    width:220px;
+    height:220px;
+    border-radius:50%;
+    background:rgba(40,167,69,.08);
+    transition:.3s;
 }
 
-.services .service-item h3 {
-  font-weight: 700;
-  margin: 10px 0 15px 0;
-  font-size: 22px;
+.services .service-item:hover .service-shape{
+    background:rgba(255,255,255,.08);
 }
 
-.services .service-item p {
-  line-height: 24px;
-  font-size: 14px;
-  margin-bottom: 0;
+.services .icon{
+    width:80px;
+    height:80px;
+    margin:20px auto;
+    border-radius:50%;
+    background:rgba(40,167,69,.08);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    box-shadow:0 0 0 15px rgba(40,167,69,.05);
 }
 
-.services .service-item:hover {
-  background: var(--accent-color);
-  border-color: var(--accent-color);
+.services .icon::before{
+    display:none;
 }
 
-.services .service-item:hover .icon {
-  background: var(--surface-color);
+.services .icon i{
+    width:55px;
+    height:55px;
+    border-radius:15px;
+    background:#28A745;
+    color:#fff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:22px;
 }
 
-.services .service-item:hover .icon i {
-  color: var(--accent-color);
+.services .service-item:hover .icon{
+    background:rgba(255,255,255,.15);
 }
 
-.services .service-item:hover .icon::before {
-  background: color-mix(in srgb, var(--background-color), transparent 70%);
+.services .service-item:hover .icon i{
+    background:#fff;
+    color:#28A745;
 }
 
-.services .service-item:hover h3,
-.services .service-item:hover p {
-  color: var(--contrast-color);
+.services .service-item h3{
+    color:#06038D;
+    font-size:17px;
+    font-weight:700;
+    line-height:1.3;
+    margin-bottom:18px;
 }
 
+.services .service-item:hover h3{
+    color:#fff !important;
+}
+
+.services .service-item ul{
+    list-style:none;
+    padding:0;
+    margin:0;
+    flex-grow:1;
+}
+
+.services .service-item p{
+    flex-grow:1;
+}
+
+.services .service-item ul li{
+    padding:8px 0;
+    color:#444;
+    font-size:16px;
+}
+
+.services .service-item ul li::before{
+    content:"✓ ";
+    color:#28A745;
+    font-weight:700;
+}
+
+.services .service-item:hover ul li,
+.services .service-item:hover p{
+    color:#fff !important;
+}
+
+.services .service-item:hover ul li::before{
+    color:#fff;
+}
+
+.know-more-btn{
+    margin-top:auto;
+    display:inline-block;
+    padding:12px 28px;
+    border:2px solid #28A745;
+    border-radius:30px;
+    font-weight:600;
+    color:#28A745;
+    background:#fff;
+    transition:.3s;
+}
+
+.services .service-item:hover .know-more-btn{
+    background:#fff;
+    color:#28A745 !important;
+    border-color:#fff;
+}
+
+.watermark-icon{
+    position:absolute;
+    right:15px;
+    bottom:10px;
+    font-size:85px;
+    opacity:.08;
+    pointer-events:none;
+    color:#28A745;
+}
+
+.services .service-item:hover .watermark-icon{
+    color:#fff;
+    opacity:.15;
+}
+
+@media(max-width:768px){
+
+    .services .service-item{
+        min-height:auto;
+    }
+
+    .watermark-icon{
+        font-size:60px;
+    }
+
+}
 /*--------------------------------------------------------------
 # Appointment Section
 --------------------------------------------------------------*/
@@ -1720,6 +1821,228 @@ section,
 .contact .php-email-form button[type=submit]:hover {
   background: color-mix(in srgb, var(--accent-color), transparent 20%);
 }
+
+
+/*==================================================
+HEALTH BUDDY SERVICES
+==================================================*/
+
+.services {
+    background: #f8fbfd;
+}
+
+/* Equal height for all cards */
+#services .row.gy-4 > [class*="col-"] {
+    display: flex;
+}
+
+#services .service-item {
+    position: relative;
+    width: 100%;
+    min-height: 470px;
+    height: 100%;
+    box-sizing: border-box;
+    background: #ffffff;
+    border-radius: 25px;
+    padding: 25px 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,.08);
+    overflow: hidden;
+    text-align: center;
+    transition: all .35s ease;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#services .service-item:hover {
+    background: linear-gradient(135deg, #28A745, #1b9439);
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,.15);
+}
+
+/* Decorative shape */
+#services .service-shape {
+    position: absolute;
+    top: -60px;
+    right: -60px;
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    background: rgba(40,167,69,.08);
+    transition: .3s;
+    pointer-events: none;
+}
+
+#services .service-item:hover .service-shape {
+    background: rgba(255,255,255,.08);
+}
+
+/* Icon alignment */
+#services .service-item .icon {
+    width: 80px;
+    height: 80px;
+    margin: 20px auto;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: rgba(40,167,69,.08);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 0 15px rgba(40,167,69,.05);
+}
+
+#services .service-item .icon::before {
+    display: none;
+}
+
+#services .service-item .icon i {
+    width: 55px;
+    height: 55px;
+    border-radius: 15px;
+    background: #28A745;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+}
+
+#services .service-item:hover .icon {
+    background: rgba(255,255,255,.15);
+}
+
+#services .service-item:hover .icon i {
+    background: #fff;
+    color: #28A745;
+}
+
+/* Heading alignment */
+#services .service-item h3 {
+    width: 100%;
+    min-height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #06038D;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin: 0 0 18px;
+    text-align: center;
+}
+
+#services .service-item:hover h3 {
+    color: #fff;
+}
+
+/* List alignment */
+#services .service-item ul {
+    width: 100%;
+    min-height: 145px;
+    list-style: none;
+    padding: 0;
+    margin: 0 0 20px;
+    text-align: left;
+    flex-grow: 1;
+}
+
+#services .service-item ul li {
+    position: relative;
+    padding: 8px 0 8px 25px;
+    color: #444;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+/* Automatic green checkmarks */
+#services .service-item ul li::before {
+    content: "\2713";
+    position: absolute;
+    left: 0;
+    top: 8px;
+    color: #28A745;
+    font-weight: 700;
+}
+
+#services .service-item p {
+    width: 100%;
+    min-height: 145px;
+    margin: 0 0 20px;
+    text-align: left;
+    flex-grow: 1;
+}
+
+#services .service-item:hover ul li,
+#services .service-item:hover p {
+    color: #fff;
+}
+
+#services .service-item:hover ul li::before {
+    color: #fff;
+}
+
+/* Know More button */
+#services .know-more-btn {
+    margin-top: auto;
+    margin-bottom: 10px;
+    display: inline-block;
+    flex-shrink: 0;
+    padding: 12px 28px;
+    border: 2px solid #28A745;
+    border-radius: 30px;
+    font-weight: 600;
+    color: #28A745;
+    background: #fff;
+    transition: .3s;
+    position: relative;
+    z-index: 2;
+}
+
+#services .service-item:hover .know-more-btn {
+    background: #fff;
+    color: #28A745;
+    border-color: #fff;
+}
+
+/* Watermark */
+#services .watermark-icon {
+    position: absolute;
+    right: 15px;
+    bottom: 10px;
+    font-size: 85px;
+    opacity: .08;
+    pointer-events: none;
+    color: #28A745;
+}
+
+#services .service-item:hover .watermark-icon {
+    color: #fff;
+    opacity: .15;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    #services .service-item {
+        min-height: 420px;
+        height: auto;
+    }
+
+    #services .service-item h3 {
+        min-height: auto;
+    }
+
+    #services .service-item ul,
+    #services .service-item p {
+        min-height: auto;
+    }
+
+    #services .watermark-icon {
+        font-size: 60px;
+    }
+}
+
+
 
 /*--------------------------------------------------------------
 # Starter Section Section
